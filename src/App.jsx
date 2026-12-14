@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import "./App.css";
 import emailjs from "@emailjs/browser";
 import { useState } from "react";
-import profilePhoto from "./images/anjali.jpg";
+import profilePhoto from "./images/Anjali.jpg";
 const skillGroups = [
   {
     number: "01",
