@@ -1,16 +1,64 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# Anjali Kumari | Developer Portfolio
 
-Currently, two official plugins are available:
+A modern, responsive personal portfolio built to showcase my technical skills, academic projects, education, and journey as an aspiring Full-Stack Developer.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Website
 
-## React Compiler
+[Visit My Portfolio](https://anjali-portfolio-madg.vercel.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the Oxlint configuration
+- Responsive design for desktop and mobile.
+- Personal introduction and profile photo.
+- Technical skills showcase.
+- Education and project sections.
+- Contact form with EmailJS integration.
+- Smooth animations and modern UI.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Framer Motion
+- EmailJS
+- Vite
+
+## 🚀 Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/anjali082830/anjali-portfolio.git
+```
+
+Navigate to the project:
+
+```bash
+cd anjali-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 👩‍💻 About Me
+
+I'm Anjali Kumari, a second-year B.Tech Computer Science and Engineering student specializing in Information Technology at SRM Institute of Science and Technology.
+
+I'm interested in full-stack development, problem-solving, and AI integration.
+
+## 🔗 Connect
+
+- GitHub: [anjali082830](https://github.com/anjali082830)
+- Portfolio: [Live Website](https://anjali-portfolio-madg.vercel.app/)
